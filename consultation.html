@@ -263,6 +263,10 @@ if (window.CFP_LIVE) {
   .mnav a.cta{margin-top:22px;padding:16px 24px;background:var(--navy-2);color:#fff;text-align:center;border:0;border-radius:3px}
   @media (min-width:1000px){.dnav{display:flex}.mob,.mnav,.mnav.open{display:none}}
   @media (max-width:560px){.topbar .tag,.topbar .tb a:nth-of-type(n+2){display:none}.topbar .tb{justify-content:center}}
+  /* Main site footer hover states */
+  footer.mf a:hover{color:#4FD48B!important}
+  footer.mf a.btn:hover{background:#fff!important;color:#12294D!important}
+  footer.mf a{text-decoration:none}
 </style>
 </head>
 <body>
@@ -463,21 +467,65 @@ if (window.CFP_LIVE) {
   </section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <div class="foot">
-      <nav class="links" aria-label="More about us">
-        <a href="about.html">About Us</a>
-        <a href="privacy-policy.html">Privacy Policy</a>
-        <a href="cookie-policy.html">Cookie Policy</a>
-        <a href="complaints.html">Complaints</a>
-        <a href="testimonials.html">What our clients say</a>
-        <a href="contact.html">Contact</a>
-      </nav>
+<footer class="mf" style="background:#0C1E3A;color:#A8BBD4;padding:72px 0 40px;margin-top:30px">
+  <div style="width:min(1200px,92vw);margin:0 auto">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:48px;padding-bottom:48px;border-bottom:1px solid rgba(255,255,255,.14)">
+      <div>
+        <img src="assets/logos/logo-footer-v3.png" alt="Castle Financial Planning" style="display:block;height:34px;width:auto;margin:0 0 22px">
+        <p style="margin:0;font-size:14.5px;line-height:1.7">Independent financial advice for individuals, families and business owners across Essex, Hertfordshire and London.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:20px;align-items:center;margin-top:26px">
+          <img src="assets/advice-guaranteed-badge.png" alt="Our advice is guaranteed" loading="lazy" style="display:block;height:88px;width:auto">
+          <img src="assets/ifa-of-the-year-2025.png" alt="IFA of the Year 2025, Company Award Winner — New Leaf COLWMA" loading="lazy" style="display:block;height:124px;width:auto">
+        </div>
+      </div>
+      <div>
+        <p style="margin:0 0 16px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#FFFFFF">Services</p>
+        <div style="display:flex;flex-direction:column;gap:10px;font-size:14.5px">
+          <a href="retirement-planning.html" style="color:#A8BBD4">Retirement Planning &amp; Pensions</a>
+          <a href="pension-review-service.html" style="color:#A8BBD4">Pension Review Service</a>
+          <a href="savings-and-investments.html" style="color:#A8BBD4">Savings &amp; Investments</a>
+          <a href="inheritance-tax-planning.html" style="color:#A8BBD4">Inheritance Tax Planning</a>
+        </div>
+      </div>
+      <div>
+        <p style="margin:0 0 16px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#FFFFFF">Company</p>
+        <div style="display:flex;flex-direction:column;gap:10px;font-size:14.5px">
+          <a href="about.html" style="color:#A8BBD4">About Us</a>
+          <a href="our-history.html" style="color:#A8BBD4">Our History</a>
+          <a href="our-values.html" style="color:#A8BBD4">Our Values</a>
+          <a href="our-advice-fees.html" style="color:#A8BBD4">Our Advice Fees</a>
+          <a href="faqs.html" style="color:#A8BBD4">FAQs</a>
+          <a href="consultation.html" style="color:#A8BBD4">Free Consultation</a>
+          <a href="insights.html" style="color:#A8BBD4">Insights</a>
+          <a href="testimonials.html" style="color:#A8BBD4">Testimonials</a>
+          <a href="contact.html" style="color:#A8BBD4">Contact</a>
+          <a href="privacy-policy.html" style="color:#A8BBD4">Privacy Policy</a>
+          <a href="cookie-policy.html" style="color:#A8BBD4">Cookie Policy</a>
+          <a href="complaints.html" style="color:#A8BBD4">Complaints Procedure</a>
+        </div>
+      </div>
+      <div>
+        <p style="margin:0 0 16px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#FFFFFF">Contact</p>
+        <div style="display:flex;flex-direction:column;gap:14px;font-size:14.5px;align-items:flex-start">
+          <a class="btn" href="contact.html" style="padding:12px 22px;background:#00A651;color:#FFFFFF;font-size:14.5px;font-weight:600;border-radius:3px">Enquire today</a>
+          <a href="mailto:john@castlefinancialplanning.co.uk" style="color:#FFFFFF;font-weight:600;word-break:break-word">john@castlefinancialplanning.co.uk</a>
+          <a href="tel:+441245526328" style="display:flex;flex-direction:column;gap:2px"><span style="font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#7C90AC">Chelmsford</span><span style="color:#FFFFFF;font-weight:600">01245 526328</span></a>
+          <a href="tel:+441279293216" style="display:flex;flex-direction:column;gap:2px"><span style="font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#7C90AC">Bishop's Stortford</span><span style="color:#FFFFFF;font-weight:600">01279 293216</span></a>
+          <a href="tel:+442036335682" style="display:flex;flex-direction:column;gap:2px"><span style="font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#7C90AC">London</span><span style="color:#FFFFFF;font-weight:600">0203 633 5682</span></a>
+          <a href="tel:+447551741008" style="display:flex;flex-direction:column;gap:2px"><span style="font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#7C90AC">Mobile</span><span style="color:#FFFFFF;font-weight:600">07551 741008</span></a>
+          <span style="display:flex;flex-direction:column;gap:2px;margin-top:18px"><span style="font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#7C93B3">Chelmsford</span><span style="line-height:1.65">Elizabeth House, 28 Baddow Road,<br>Chelmsford, Essex, CM2 0DG</span></span>
+          <span style="display:flex;flex-direction:column;gap:2px;margin-top:18px"><span style="font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#7C93B3">Bishop's Stortford</span><span style="line-height:1.65">Thremhall Park, Start Hill,<br>Bishop's Stortford, Hertfordshire, CM22 7WE</span></span>
+          <span style="display:flex;flex-direction:column;gap:2px;margin-top:18px"><span style="font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#7C93B3">London</span><span style="line-height:1.65">167-169 Great Portland Street,<br>London, W1W 5PF</span></span>
+        </div>
+      </div>
     </div>
-    <div class="legal">
-      <p>John Castle, trading as Castle Financial Planning, is an Appointed Representative of New Leaf Distribution Ltd which is authorised and regulated by the Financial Conduct Authority. FCA Number 460421. Head Office: 165-167 High Street, Rayleigh, Essex, SS6 7QA. Company registration Number 5520001.</p>
-      <p>Investments and the income from them may go down as well as up and you may get back less than the amount invested. © Castle Financial Planning 2026</p>
+    <div style="padding-top:32px;display:flex;flex-direction:column;gap:16px">
+      <p style="margin:0;font-size:12.5px;line-height:1.7;color:#7C90AC">John Castle, trading as Castle Financial Planning, is an Appointed Representative of New Leaf Distribution Ltd which is authorised and regulated by the Financial Conduct Authority. FCA Number 460421. Head Office: 165-167 High Street, Rayleigh, Essex, SS6 7QA. Company registration Number 5520001.</p>
+      <p style="margin:0;font-size:12.5px;line-height:1.7;color:#7C90AC">Our services relate to certain investments whose prices are dependent on fluctuations in the financial markets beyond our control. Investments and the income from them may go down as well as up and you may get back less than the amount invested. Past performance cannot be used as a reliable prediction of future performance.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between;padding-top:8px;border-top:1px solid rgba(255,255,255,.1)">
+        <p style="margin:0;font-size:12.5px;color:#7C90AC">© Castle Financial Planning 2026</p>
+        <p style="margin:0;font-size:12.5px;color:#7C90AC">Website build by <a href="https://www.jwcperformance.co.uk" target="_blank" rel="noopener" style="color:#A8BBD4;border-bottom:1px solid rgba(168,187,212,.4)">JWC Performance</a></p>
+      </div>
     </div>
   </div>
 </footer>
